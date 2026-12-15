@@ -3,6 +3,28 @@
     <channel>
         <title>Windfall</title>
         <item>
+            <title>0.2</title>
+            <pubDate>Tue, 15 Dec 2026 10:00:11 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Windfall 0.2: tutte e quattro le stagioni</h2>
+<ul>
+  <li><strong>Primavera, Estate e Autunno:</strong> petali di ciliegio, farfalle, prato sul Dock, arcobaleno, lucciole attorno al puntatore, bolle di sapone, stelle cadenti, foglie d’autunno, nebbia e stormi in cielo.</li>
+  <li><strong>Stagione automatica e ricorrenze:</strong> cambia da sola durante l’anno seguendo il calendario e l’ora del giorno, con 9 ricorrenze attivabili una per una.</li>
+  <li><strong>Nuove decorazioni e visitatori sul Dock:</strong> vaso fiorito, casina, pettirosso, girasole, lanterna, barchetta, zucca, funghi e riccio.</li>
+  <li><strong>Resa visiva e menu rinnovati:</strong> neve più morbida con ghiaccioli e brina, luci notturne scintillanti, cambio scrivania pulito con le app a schermo intero e nuovo pannello nella barra dei menu.</li>
+</ul>
+]]></description>
+            <enclosure url="https://matteopiccadaci.github.io/windfall/aggiornamenti/Windfall-0.2.zip" length="3903493" type="application/octet-stream" sparkle:edSignature="pu0AF4ryAbIvEaIEW55ommrFfboix+mLZEfAIQhnfJmVFqJjOqIIlwtm0LjeSdFZ+ljUOF4N2FV/ZhYt1KeDAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://matteopiccadaci.github.io/windfall/aggiornamenti/Windfall4-3.delta" sparkle:deltaFrom="3" length="2483234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lgGvS9znB6RwCN6vObIDxBrfvb5diIHC470vhGUDza1XGv0HJoJRLTxK8D2UIpWQ0BnuBnhaesrIsMtYnzhIDQ=="/>
+                <enclosure url="https://matteopiccadaci.github.io/windfall/aggiornamenti/Windfall4-2.delta" sparkle:deltaFrom="2" length="2496202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="en8garzOkavnsDB6XbpT23CKLPtQ8IG2hzzimW2eEfHbXnkkVFUX2rJGgRdLwp11aHjoenxW89JHpsbXzfB+Aw=="/>
+                <enclosure url="https://matteopiccadaci.github.io/windfall/aggiornamenti/Windfall4-1.delta" sparkle:deltaFrom="1" length="2503614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kpv5H3TwDq3egt9ccQegBU6WPjTcMc8o0KXQYZ+qZben2Z5b6+LZ9iWFITYS+jKFF9Osu0/CEPIqatU9Fz9bAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.2</title>
             <pubDate>Sun, 22 Nov 2026 17:09:07 +0100</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -41,22 +63,6 @@
             <sparkle:deltas>
                 <enclosure url="https://matteopiccadaci.github.io/windfall/aggiornamenti/Windfall2-1.delta" sparkle:deltaFrom="1" length="107386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fH4cj6wTVnwnSP/yN4do1Jx1jrxg+G3dtoSLbVA4UCug245yeyRo6vqUsKp3viHSBE1l2X34sMSv4EMdF8FKDQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1</title>
-            <pubDate>Sun, 22 Nov 2026 16:16:28 +0100</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Windfall 0.1: l'edizione di Natale</h2>
-<ul>
-  <li>Neve sopra le finestre, che si posa sui bordi e sul Dock.</li>
-  <li>Albero da decorare e pupazzo di neve.</li>
-  <li>Slider dell'intensità, da niente a bufera.</li>
-</ul>
-]]></description>
-            <enclosure url="https://matteopiccadaci.github.io/windfall/aggiornamenti/Windfall-0.1.zip" length="2040729" type="application/octet-stream" sparkle:edSignature="/pSKt4kYV1QQWJa9YTeHNZvnAjQy692RaGbjUamYVgtb0c1Sd5Dt+GzfIexpoz3Mu/XZlAXiisJSLDBf+UmIAw=="/>
         </item>
     </channel>
 </rss>
